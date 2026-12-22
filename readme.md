@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.png" alt="EasyReq Logo" width="88" height="88" />
+  <img src="images/logo.png" alt="EasyReq Logo" width="88" height="88" />
 </p>
 
 <h1 align="center">EasyReq</h1>
