@@ -24,6 +24,11 @@
 
 > All versions: [EasyReq Releases](https://github.com/StarrkF/EasyReq-Releases/releases)
 
+> [!NOTE]
+> **macOS First Launch:** Because EasyReq is not yet notarized with an Apple Developer certificate, macOS may show *"Apple could not verify EasyReq.app"* on first launch. Click **Done**, then go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** (one-time only).
+>
+> *If macOS instead says the app is "damaged", move EasyReq to `Applications` and run `xattr -cr /Applications/EasyReq.app` in Terminal.*
+
 ## EasyReq vs. Other API Clients
 
 | Feature | EasyReq | Other Clients |
@@ -65,6 +70,11 @@
 | Linux (Debian / Ubuntu) | `EasyReq_1.0_amd64.deb` | [İndir (.deb)](https://github.com/StarrkF/EasyReq-Releases/releases/latest/download/EasyReq_1.0_amd64.deb) |
 
 > Tüm sürümler: [EasyReq Releases](https://github.com/StarrkF/EasyReq-Releases/releases)
+
+> [!NOTE]
+> **macOS İlk Açılış Notu:** EasyReq henüz Apple Developer sertifikasıyla noter onaylı (notarized) olmadığı için ilk açılışta *"Apple could not verify EasyReq.app"* uyarısı çıkabilir. **Done (Bitti)** butonuna tıklayıp **Sistem Ayarları → Gizlilik ve Güvenlik** bölümüne gidin ve en alttaki **Yine de Aç (Open Anyway)** butonuna tıklayın (yalnızca ilk seferde gerekir).
+>
+> *Eğer macOS uygulama için "hasarlı (damaged)" uyarısı verirse EasyReq'i `Applications` klasörüne taşıyıp Terminal'de `xattr -cr /Applications/EasyReq.app` komutunu çalıştırın.*
 
 ## EasyReq ve Diğer Uygulamalar
 
