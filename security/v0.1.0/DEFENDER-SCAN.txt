@@ -1,0 +1,7 @@
+# Microsoft Defender Scan Report
+
+- File: EasyReq_0.1.0_setup.exe
+- Scanner: Microsoft Defender Antivirus
+- Scan date (UTC): 2026-12-23 11:28:26
+- Result: PASSED
+- Detections: 0
