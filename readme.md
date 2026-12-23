@@ -24,6 +24,9 @@
 
 > All versions: [EasyReq Releases](https://github.com/StarrkF/EasyReq-Releases/releases)
 
+## Security & Verification
+> [Latest Security Report](security/LATEST.md) · [Security Archive (All Versions)](security/README.md) · [VirusTotal Manual Check](https://www.virustotal.com/gui/home/upload)
+>
 > [!NOTE]
 > **macOS First Launch:** Because EasyReq is not yet notarized with an Apple Developer certificate, macOS may show *"Apple could not verify EasyReq.app"* on first launch. Click **Done**, then go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** (one-time only).
 >
@@ -71,6 +74,9 @@
 
 > Tüm sürümler: [EasyReq Releases](https://github.com/StarrkF/EasyReq-Releases/releases)
 
+## Güvenlik & Doğrulama
+> [Güncel Güvenlik Raporu](security/LATEST.md) · [Güvenlik Arşivi (Tüm Sürümler)](security/README.md) · [VirusTotal Kontrolü](https://www.virustotal.com/gui/home/upload)
+>
 > [!NOTE]
 > **macOS İlk Açılış Notu:** EasyReq henüz Apple Developer sertifikasıyla noter onaylı (notarized) olmadığı için ilk açılışta *"Apple could not verify EasyReq.app"* uyarısı çıkabilir. **Done (Bitti)** butonuna tıklayıp **Sistem Ayarları → Gizlilik ve Güvenlik** bölümüne gidin ve en alttaki **Yine de Aç (Open Anyway)** butonuna tıklayın (yalnızca ilk seferde gerekir).
 >
